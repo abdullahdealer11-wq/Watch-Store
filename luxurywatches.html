@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Watch Store</title>
+    <style>
+	    body {
+		     background-Color: lightblue;
+			 font-family: Arial, sans-serif;
+	    }
+       .menu {
+           background-color: darkblue;
+           padding: 10px;
+           text-align: center;
+       }
+       .menu a {
+           color: white;
+           text-decoration: none;
+           margin: 15px;
+           font-size: 18px;
+       }
+       .menu a:hover {
+           color: yellow;
+       }
+	   .menu ul {
+	         display: inline-block;
+			 position: relative;
+		}
+		
+	    .menu ul li {
+		    display: inline-block;
+			position: relative;
+		}
+		.menu ul li a {
+		      color: white;
+			  text-decoration: none;
+			  padding: 10px 15px;
+			  display: block;
+			  font-size: 18px;
+		}
+		/* show dropdown when hover */
+		.menu ul li:hover ul { 
+		      display: block;
+		} 
+		 .menu ul li ul li {
+		       display: block;
+			   text-align: left;
+		}
+		h1 {
+		    color: navy;
+			margin-left:20px;
+		}
+		p {
+		   color: navy;
+		   margin-left: 20px;
+		}
+		 .logo {
+	        text-align:left;
+			background-Color:white;                     /* white background box */
+			border:4px solid black;                     /* black border around logo area */
+			border-radius:15px;                         /* rounded corners*/
+			width:160px;                                /* width of logo box */
+			margin: 40px 0 40px 40px;                            /* centers box on page */
+			padding:10px;                               /* space inside bordre */
+			box-shadow:4px 4px 4px 10px gray;
+	   
+	   }
+    </style>
+</head>
+<body>
+
+      <!--Navigation menu-->	  
+      <div class="menu">
+	         <div class="logo">
+	         <a href="watch store.html"><img src="logo.png" alt="Shop Logo"></a>
+			 </div>
+
+    <ul>
+	    <!--Home with dropdown -->
+      <li>
+	  <a href="#">Home▾</a>
+	     <ul>
+          <li><a href="luxurywatches.html">Luxury Watches</a></li>
+          <li><a href="smartwatches.html">Smart watches</a></li>
+          <li><a href="fashionwatches.html">Fashion Watches</a></li>
+        </ul>
+      <li><a href="#">About</a></li>
+      <li><a href="sale.html">Sale</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+	</li>
+	
+  </div>
+  
+           <img src="image1.jpg" alt="image6" style="border: 5px solid  lightblue; "width="300">
+		   <img src="image2.jpg" alt="image6" style="border: 15px solid  lightblue; "width="300">	   
+	       <img src="image3.jpg" alt="image6" style="border: 5px solid  lightblue; "width="300">
+    <center>		 
+		 <img src="image4.jpg" alt="image6" style="border: 5px solid  lightblue; "width="300">
+	</center>	   
+</body>
+</html>

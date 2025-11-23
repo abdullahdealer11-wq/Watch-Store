@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dropdown Menu Example</title>
+  <style>
+       body {
+           background-color: lightblue;
+           font-family: Arial, sans-serif;
+       }
+
+       .menu {
+           background-color: darkblue;
+           padding: 10px;
+           text-align: center;
+       }
+
+       .menu ul {
+           list-style-type: none;
+           margin: 0;
+           padding: 0;
+       }
+
+       .menu ul li {
+           display: inline-block;
+           position: relative;
+       }
+
+       .menu ul li a {
+           color: white;
+           text-decoration: none;
+           padding: 10px 15px;
+           display: block;
+           font-size: 18px;
+           transition: 0.3s;
+           cursor: pointer;
+       }
+
+       .menu ul li a:hover {
+           color: yellow;
+           background: navy;
+       }
+
+       /* Dropdown menu hidden by default */
+       .menu ul li ul {
+           display: none;
+           position: absolute;
+           background: darkblue;
+           padding: 0;
+           margin: 0;
+           list-style: none;
+           min-width: 150px;
+           z-index: 1000;
+       }
+
+       /* Show dropdown when hover */
+       .menu ul li:hover ul {
+           display: block;
+           top: 100%;
+           left: 0;
+       }
+
+       .menu ul li ul li {
+           display: block;
+           text-align: left;
+       }
+
+       h1 {
+           color: navy;
+           margin-left: 20px;
+       }
+
+       p {
+           text-align: center;
+           color: blue;
+       }
+	   
+	  
+  </style>
+</head>
+<body>
+    <!--Navigation menu-->	  
+        <div class="menu">
+	         <div class="logo">
+	         <a href="watch store.html"><img src="logo.png" alt="Shop Logo"></a>
+			 </div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li>
+        <a href="#">Services ▾</a>
+        <ul>
+          <li><a href="#">Luxury Watches</a></li>
+          <li><a href="#">Smartwatches</a></li>
+          <li><a href="#">Fashion Watches</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+
+  <h1>Welcome to Our Website</h1>
+  <p>Explore our services and learn more about what we offer.</p>
+
+</body>
+</html>
